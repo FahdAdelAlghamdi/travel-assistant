@@ -1,5 +1,7 @@
 # Travel Assistant API
 
+**Live demo:** https://travel-assistant-api-y29f.onrender.com · **API docs:** https://travel-assistant-api-y29f.onrender.com/docs
+
 Type a city name and get its **current weather**, **today's prayer times** and the **exchange rate** to the local currency in **one API call**.
 
 It ships with a **bilingual (Arabic / English) website** at `/` and a documented REST API at `/docs`.
